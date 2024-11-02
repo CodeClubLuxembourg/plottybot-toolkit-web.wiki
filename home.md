@@ -1,15 +1,17 @@
-# Introduction & System Requirements
+# Introduction & Setup
 
 ## Introduction
-**PlottyBot** is a project aimed at controlling an XY plotter using a web interface. It integrates PHP and JavaScript for frontend functionality and Python for backend operations. This setup makes it versatile for educational purposes and creative drawing projects.
+**PlottyBot** is a project aimed at controlling an XY plotter via a web interface, utilizing PHP and JavaScript for frontend interactions and Python for backend operations.
 
 ## System Requirements
-Ensure the following components are in place to run PlottyBot:
-- **Raspberry Pi** (any compatible model)
-- **Python 3.x** for backend processing
-- **PHP-compatible web server** (e.g., Apache) for the frontend
+- **Raspberry Pi**
+- **Python 3.x**
+- **PHP-compatible Web Server**
+
+## Installation
+1. Flash the SD card with the provided image.
+2. Insert the SD card into the Raspberry Pi and boot it up.
 
 ## Navigation
-- [Next: Installation Guide](Installation-Guide)
+- [Next: File Structure & Python Server](File-Structure-&-Python-Server)
 - [Overview](Home)
-- [File Structure](File-Structure)
