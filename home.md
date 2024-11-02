@@ -24,4 +24,4 @@
 *Insert relevant image here when available.*
 
 ## Navigation
-- [Next: Python Server Functionality](Python-Server-Functionality)
+- [Next: Python Server Functionality](Python-Server)
