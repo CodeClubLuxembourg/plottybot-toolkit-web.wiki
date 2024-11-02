@@ -1,16 +1,16 @@
-# File Structure Overview
+# File Structure & Python Server
 
 ## File Structure
-The PlottyBot project follows this file structure:
-
-- **/var/www/html**: Contains PHP and JavaScript files for the web interface.
-  - `command.php`: PHP script for sending plotter commands.
-  - `calibration.php`: HTML file for calibration.
-  - `javascript.js`: JavaScript for frontend interactions.
+- **/var/www/html**: Contains frontend files (PHP, JavaScript).
 - **/usr/local/bin/plottybot.py**: Python script for the command server.
-- **/root/variables.json**: Stores working variables across reboots.
+- **/root/variables.json**: Stores variables across reboots.
+
+## Python Server Functionality
+- Listens on port 1337.
+- Uses `pigpio` and `RPi.GPIO` for motor control.
+- Configured to start at boot via `/etc/rc.local`.
 
 ## Navigation
-- [Previous: Installation Guide](Installation-Guide)
-- [Next: Python Server Functionality](Python-Server-Functionality)
+- [Previous: Introduction & Setup](Introduction-&-Setup)
+- [Next: Debugging, Management & Frontend Overview](Debugging-Management-&-Frontend-Overview)
 - [Overview](Home)
