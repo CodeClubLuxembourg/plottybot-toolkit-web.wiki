@@ -22,6 +22,9 @@ rm /var/log/plottybot.stderr.log || true
 ### Accessing the Screen Session
 - Use the command `sudo screen -r plottybot` to re-attach to the screen session.
 
+### Detaching
+- To detach from a `screen` session without terminating it, press the following key combination: `Ctrl + A` followed by `D`
+
 ### Stopping the Service
 - To stop the Python server, find the PID with:
 ```console
