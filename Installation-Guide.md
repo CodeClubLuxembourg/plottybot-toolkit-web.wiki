@@ -7,5 +7,5 @@ Follow these steps to set up PlottyBot:
 
 ## Navigation
 - [Previous: Introduction & System Requirements](Introduction-&-System-Requirements)
-- [Next: File Structure Overview](File-Structure)
+- [Next: File Structure Overview](File-Structure-overview)
 - [Overview](Home)
