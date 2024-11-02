@@ -1,5 +1,3 @@
-# Home
-
 ## Introduction
 **PlottyBot** is a project aimed at controlling an XY plotter via a web interface. It uses a combination of PHP and JavaScript for the frontend and Python for the backend, making it a versatile tool for educational and creative projects.
 
