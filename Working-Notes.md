@@ -1,8 +1,10 @@
 **Just writing (raw) here stuff done while building the scratch env. **
 
-``----``
-``wget https://github.com/CodeClubLuxembourg/codeclub-scratch-mod/releases/download/v1.0.0/scratch-gui-build.tar.gz``
-``cd /var/www/html/``
+``----
+wget https://github.com/CodeClubLuxembourg/codeclub-scratch-mod/releases/download/v1.0.0/scratch-gui-build.tar.gz
+
+cd /var/www/html/``
+
 ``sudo mkdir scratch``
 ``cd test/``
 ``tar -xzvf ../scratch-gui-build.tar.gz ``
@@ -52,5 +54,6 @@
 ``----``
 ``michaelstilmant@Michaels-Mac-mini plottybot % ssh michael@192.168.178.192``
 ``michael@nestor:~$ ``
+
 
 
