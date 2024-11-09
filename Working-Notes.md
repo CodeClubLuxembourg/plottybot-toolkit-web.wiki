@@ -424,3 +424,33 @@ npm install --only=prod
 
 at this point I used ben img to mount gondola and plotty bit version ot have both on git
 
+-----
+michaelstilmant@Michaels-Mac-mini ~ % sudo brew services start php
+michaelstilmant@Michaels-Mac-mini ~ % ls /usr/local/opt/php/lib/httpd/modules
+michaelstilmant@Michaels-Mac-mini Documents % tail -f /var/log/apache2/error_log
+michaelstilmant@Michaels-Mac-mini Documents % php -S localhost:8080
+[Mon Nov  6 19:24:04 2023] PHP 8.2.12 Development Server (http://localhost:8080) started
+[Mon Nov  6 19:24:23 2023] [::1]:59211 Accepted
+[Mon Nov  6 19:24:23 2023] [::1]:59212 Accepted
+[Mon Nov  6 19:24:23 2023] [::1]:59211 [200]: GET /phpinfo.php
+[Mon Nov  6 19:24:23 2023] [::1]:59211 Closing
+[Mon Nov  6 19:24:23 2023] [::1]:59212 [404]: GET /favicon.ico - No such file or directory
+[Mon Nov  6 19:24:23 2023] [::1]:59212 Closing
+michaelstilmant@Michaels-Mac-mini Documents % sudo brew services start php
+michaelstilmant@Michaels-Mac-mini ~ % cd Desktop/codeclub
+michaelstilmant@Michaels-Mac-mini codeclub % cd plottybot
+michaelstilmant@Michaels-Mac-mini plottybot % ls
+IMG ISO			assets			git			scratch mod release
+michaelstilmant@Michaels-Mac-mini plottybot % cd git
+michaelstilmant@Michaels-Mac-mini git % ls
+ArtifyZone		Drawing-Robot		PlottyBotEmulator	PlottyDriverPy
+michaelstilmant@Michaels-Mac-mini git % git clone https://github.com/CodeClubLuxembourg/PlottybotSettingsWeb.git 
+
+michaelstilmant@Michaels-Mac-mini git % php -S localhost:8080                                                   
+[Mon Nov  6 20:27:39 2023] PHP 8.2.12 Development Server (http://localhost:8080) started
+michaelstilmant@Michaels-Mac-mini PlottybotSettingsWeb % php -S localhost:8080 router.php
+michaelstilmant@Michaels-Mac-mini PlottybotSettingsWeb % ls
+README.md	api.php		devices.json	devices.php	router.php
+-----
+
+michaelstilmant@Michaels-Mac-mini ~ %  cd /Users/michaelstilmant/Desktop/codeclub/plottybot/git/Drawing-Robot/plottybot ; /usr/bin/env /usr/local/bin/python3 /Users/michaelstilmant/.vscode/extensions/ms-python.python-2023.20.0/pythonFiles/lib/python/debugpy/adapter/../../debugpy/launcher 63041 -- /Users/michaelstilmant/Desktop/codeclub/plottybot/git/Drawing-Robot/plottybot/plottybot_emulator.py 
