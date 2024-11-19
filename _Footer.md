@@ -1,4 +1,4 @@
-Based on original work by [Ben Servoz](https://ben.akrin.com/plottybot/). Created and maintained by [Michael Stilmant and Code Club Luxembourg](https://github.com/CodeClubLuxembourg). Contributions are welcome!
+Based on original work by [Ben Servoz](https://ben.akrin.com/plottybot/). Created and maintained by [Code Club Luxembourg](https://github.com/CodeClubLuxembourg). Contributions are welcome!
 
 [View the main repository](https://github.com/CodeClubLuxembourg/plottybot-toolkit-web)
 
