@@ -32,11 +32,9 @@ Update:
 
 Save and exit.
 
-* * * * *
 
-### **AutoHotspot Script**
 
-`sudo nano /etc/hostapd/hostapd.conf`
+
 
 
 * * * * *
