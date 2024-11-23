@@ -1,0 +1,83 @@
+### **Hostname Setup**
+
+`sudo hostnamectl set-hostname plottybot01`
+
+-   Updates system hostname to `plottybot01`.
+
+* * * * *
+
+### **Wi-Fi Country**
+
+Set the Wi-Fi country to Luxembourg:
+
+`sudo raspi-config nonint do_wifi_country LU`
+
+* * * * *
+
+### **AP Configuration**
+
+Modify the hostapd configuration for unique SSID and password:
+
+`sudo nano /etc/hostapd/hostapd.conf`
+
+Update:
+
+-   `ssid=PlottyBot01`
+-   `wpa_passphrase=1234567890`
+
+Save and exit.
+
+* * * * *
+
+### **AutoHotspot Script**
+
+Edit `/usr/bin/autohotspot` to append numbers for unique fallback APs:
+
+1.  Find the section setting `SSID`:
+    `ssid="PlottyBot01"`
+
+2.  Modify logic to append the hostname:
+    `ssid="$(hostname)"`
+
+* * * * *
+
+### **Static IP Address**
+
+Ensure `dhcpcd.conf` has the proper fallback IP:
+`sudo nano /etc/dhcpcd.conf`
+
+Add:
+`interface wlan0
+static ip_address=10.0.0.5/24`
+
+* * * * *
+
+### **DNS Configuration**
+
+Ensure fallback DNS:
+`echo 'nameserver 1.1.1.1' | sudo tee /etc/resolv.conf
+echo 'nameserver 8.8.8.8' | sudo tee -a /etc/resolv.conf`
+
+* * * * *
+
+### **Persistent AP Fallback**
+
+Ensure the cron job runs correctly for fallback:
+`sudo nano /etc/cron.d/autohotspot`
+
+Ensure content:
+`* * * * * root /usr/bin/autohotspot`
+
+* * * * *
+
+### **Testing the Configuration**
+
+Reboot and verify:
+`sudo reboot`
+
+After reboot:
+
+1.  Connect to `PlottyBot01` AP.
+2.  Access the interface at `http://plottybot01.local` or `http://10.0.0.5`.
+
+This ensures each PlottyBot has a unique hostname, AP, and fallback behavior. Repeat for other PlottyBots by incrementing numbers in `hostname`, `hostapd`, and `autohotspot` configurations.
