@@ -4,9 +4,9 @@
 
 -   Updates system hostname to `plottybot01`.
 
-Alternatives : 
-> /etc/hostname
-> /etc/hosts
+in fact the following to change: 
+*  /etc/hostname
+*  /etc/hosts
 
 
 * * * * *
