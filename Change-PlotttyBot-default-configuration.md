@@ -4,6 +4,11 @@
 
 -   Updates system hostname to `plottybot01`.
 
+Alternatives : 
+> /etc/hostname
+> /etc/hosts
+
+
 * * * * *
 
 ### **Wi-Fi Country**
