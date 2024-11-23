@@ -36,13 +36,8 @@ Save and exit.
 
 ### **AutoHotspot Script**
 
-Edit `/usr/bin/autohotspot` to append numbers for unique fallback APs:
+`sudo nano /etc/hostapd/hostapd.conf`
 
-1.  Find the section setting `SSID`:
-    `ssid="PlottyBot01"`
-
-2.  Modify logic to append the hostname:
-    `ssid="$(hostname)"`
 
 * * * * *
 
