@@ -10,7 +10,7 @@ sudo nano /etc/hostapd/hostapd.conf
 
 ```
 * * * * *
-### **Hostname Setup**
+## **Hostname Setup**
 
 `sudo hostnamectl set-hostname plottybot01`
 
@@ -22,20 +22,13 @@ at the end the following is still better to change its name (none of the command
 *  `sudo nano /etc/hostname`
 *  `sudo nano /etc/hosts`
 
-
-
-***
-
-
-### **Wi-Fi Country**
+## **Wi-Fi Country**
 
 Set the Wi-Fi country to Luxembourg:
 
 `sudo raspi-config nonint do_wifi_country LU`
 
-* * * * *
-
-### **AP Configuration**
+## **AP Configuration**
 
 Modify the hostapd configuration for unique SSID and password:
 
@@ -48,14 +41,7 @@ Update:
 
 Save and exit.
 
-
-
-
-
-
-* * * * *
-
-### **Static IP Address**
+## **Static IP Address**
 
 Ensure `dhcpcd.conf` has the proper fallback IP:
 `sudo nano /etc/dhcpcd.conf`
@@ -64,17 +50,13 @@ Add:
 `interface wlan0
 static ip_address=10.0.0.5/24`
 
-* * * * *
-
-### **DNS Configuration**
+## **DNS Configuration**
 
 Ensure fallback DNS:
 `echo 'nameserver 1.1.1.1' | sudo tee /etc/resolv.conf
 echo 'nameserver 8.8.8.8' | sudo tee -a /etc/resolv.conf`
 
-* * * * *
-
-### **Persistent AP Fallback**
+## **Persistent AP Fallback**
 
 Ensure the cron job runs correctly for fallback:
 `sudo nano /etc/cron.d/autohotspot`
@@ -82,9 +64,7 @@ Ensure the cron job runs correctly for fallback:
 Ensure content:
 `* * * * * root /usr/bin/autohotspot`
 
-* * * * *
-
-### **Testing the Configuration**
+## **Testing the Configuration**
 
 Reboot and verify:
 `sudo reboot`
