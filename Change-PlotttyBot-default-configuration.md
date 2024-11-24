@@ -5,6 +5,7 @@
 sudo nano /etc/hostname
 sudo nano /etc/hosts
 sudo raspi-config nonint do_wifi_country LU
+sudo timedatectl set-timezone Europe/Luxembourg
 sudo nano /etc/hostapd/hostapd.conf 
 
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
