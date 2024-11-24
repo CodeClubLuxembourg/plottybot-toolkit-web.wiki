@@ -29,6 +29,8 @@ sudo cp codeclub/plottybot_scratch.py /usr/local/bin/.
 sudo chmod 555 /usr/local/bin/plottybot_scratch.py
 sudo chmod 555 /usr/local/bin/plottybot.py
 sudo cp codeclub/rc.local /etc/rc.local
+
+#fix IP address on wifi router
 ```
 * * * * *
 ## **Hostname Setup**
