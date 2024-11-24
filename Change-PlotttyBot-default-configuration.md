@@ -6,7 +6,7 @@
 
 `sudo raspi-config nonint do_hostname plottybot02`
 
-at the end the following is still better to change its name: 
+at the end the following is still better to change its name (none of the command above change the `hosts` file): 
 *  `sudo nano /etc/hostname`
 *  `sudo nano /etc/hosts`
 
