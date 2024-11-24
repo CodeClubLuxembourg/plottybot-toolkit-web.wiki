@@ -1,13 +1,23 @@
 ## TL;DR
 
-``` bash
-sudo pip3 install websockets
+```Bash
+
 sudo nano /etc/hostname
 sudo nano /etc/hosts
 sudo raspi-config nonint do_wifi_country LU
 sudo nano /etc/hostapd/hostapd.conf 
 
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+update_config=1
+country=LU
 
+network={
+        ssid="Code Club"
+        psk="Kxxxxxxx0"
+        key_mgmt=WPA-PSK
+}
+#reboot
+sudo pip3 install websockets
 ```
 * * * * *
 ## **Hostname Setup**
@@ -40,6 +50,10 @@ Update:
 -   `wpa_passphrase=1234567890`
 
 Save and exit.
+
+## Wifi connection to Code Club
+Normally http://10.0.0.5/  -> to setup wifi
+but that anyway create a connection if US
 
 ## **Static IP Address**
 
