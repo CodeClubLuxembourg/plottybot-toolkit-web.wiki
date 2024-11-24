@@ -20,6 +20,15 @@ network={
 }
 #reboot
 sudo pip3 install websockets
+
+sudo cp codeclub/calibration.php /var/www/html/.
+sudo cp codeclub/gcode.php /var/www/html/.
+sudo cp codeclub/javascript.js /var/www/html/.
+sudo cp codeclub/plottybot.py /usr/local/bin/.
+sudo cp codeclub/plottybot_scratch.py /usr/local/bin/.
+sudo chmod 555 /usr/local/bin/plottybot_scratch.py
+sudo chmod 555 /usr/local/bin/plottybot.py
+sudo cp codeclub/rc.local /etc/rc.local
 ```
 * * * * *
 ## **Hostname Setup**
