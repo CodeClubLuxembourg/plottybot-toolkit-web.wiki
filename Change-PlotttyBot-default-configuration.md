@@ -1,3 +1,14 @@
+tl;dr
+``` bash
+sudo pip3 install websockets
+sudo nano /etc/hostname
+sudo nano /etc/hosts
+sudo raspi-config nonint do_wifi_country LU
+sudo nano /etc/hostapd/hostapd.conf 
+
+
+```
+
 ### **Hostname Setup**
 
 `sudo hostnamectl set-hostname plottybot01`
