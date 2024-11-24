@@ -1,4 +1,5 @@
-tl;dr
+## TL;DR
+
 ``` bash
 sudo pip3 install websockets
 sudo nano /etc/hostname
@@ -8,7 +9,7 @@ sudo nano /etc/hostapd/hostapd.conf
 
 
 ```
-
+* * * * *
 ### **Hostname Setup**
 
 `sudo hostnamectl set-hostname plottybot01`
@@ -22,7 +23,9 @@ at the end the following is still better to change its name (none of the command
 *  `sudo nano /etc/hosts`
 
 
-* * * * *
+
+***
+
 
 ### **Wi-Fi Country**
 
