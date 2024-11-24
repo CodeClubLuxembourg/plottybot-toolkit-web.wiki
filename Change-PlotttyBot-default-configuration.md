@@ -4,9 +4,11 @@
 
 -   Updates system hostname to `plottybot01`.
 
-in fact the following to change: 
-*  /etc/hostname
-*  /etc/hosts
+`sudo raspi-config nonint do_hostname plottybot02`
+
+at the end the following is still better to change its name: 
+*  `sudo nano /etc/hostname`
+*  `sudo nano /etc/hosts`
 
 
 * * * * *
