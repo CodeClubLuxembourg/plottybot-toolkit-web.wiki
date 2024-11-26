@@ -1,5 +1,10 @@
 ### PlottyBot Development Documentation
 * * * * *
+
+## sudo screen -r plottybot
+## sudo screen -r plottybot_scratch  
+
+
 #### Overview
 The **PlottyBot** project integrates a customized Scratch interface to control an XY plotter (PlottyBot). The setup consists of two main components, `scratch-vm` and `scratch-gui`, which enable interactive drawing commands through Scratch, targeting educational and interactive learning environments.
 * * * * *
